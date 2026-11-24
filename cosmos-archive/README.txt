@@ -1,9 +1,9 @@
-PhotoNest — Thư viện ảnh offline
+COSMOS ARCHIVE — Thư viện hình minh họa thiên văn
 
-1. Giải nén thư mục.
-2. Mở index.html bằng trình duyệt.
-3. Chọn chủ đề, xem chi tiết, tải các ảnh có sẵn hoặc điền thông tin thêm ảnh.
-4. Gửi form để chuyển tới trang xác nhận “Đã ghi nhận thông tin!”.
-
-Website chỉ dùng HTML + CSS; không dùng JavaScript, thư viện ngoài hoặc mạng Internet.
-Form không lưu dữ liệu, không thêm hình vào thư viện. Địa chỉ của trang xác nhận có thể chứa các trường dữ liệu GET; không nhập thông tin nhạy cảm.
+Phát triển từ source PhotoNest_App_Offline của giảng viên WD-Lab03.
+Mở index.html bằng trình duyệt hoặc phục vụ thư mục qua HTTP cục bộ.
+Chọn chủ đề bằng bộ lọc, mở chi tiết ảnh, tải SVG, hoặc thử biểu mẫu.
+12 SVG được tạo riêng cho bài thực hành, là hình minh họa, không phải ảnh quan sát hay tài nguyên NASA/ESA.
+Biểu mẫu GET chỉ chuyển đến form-result.html; không upload, không lưu dữ liệu.
+Không nhập thông tin nhạy cảm vào biểu mẫu.
+Chỉ sử dụng HTML5, CSS và tài nguyên cục bộ.

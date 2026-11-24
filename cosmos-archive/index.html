@@ -1,39 +1,978 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="PhotoNest — Thư viện ảnh cá nhân"><title>PhotoNest | Thư viện ảnh</title><link rel="stylesheet" href="styles.css"></head>
-<body>
-<a class="skip-link" href="#gallery">Đến thư viện ảnh</a>
-<div class="app">
-<aside class="sidebar"><a class="brand" href="index.html"><span class="brand-icon">◈</span><span>photo<b>nest</b><small>PHOTO LIBRARY</small></span></a><p class="nav-label">KHÔNG GIAN CỦA BẠN</p><nav class="nav-links" aria-label="Điều hướng"><a class="nav-active" href="#gallery"><span>▦</span> Thư viện ảnh</a><a href="#collections"><span>▤</span> Bộ sưu tập</a><a href="#add-photo"><span>⊕</span> Thêm ảnh</a></nav><p class="nav-label">BỘ SƯU TẬP</p><div class="side-collections"><a href="#collections"><span class="dot coral"></span> Du lịch <small>04</small></a><a href="#collections"><span class="dot aqua"></span> Thiên nhiên <small>04</small></a><a href="#collections"><span class="dot purple"></span> Thành phố <small>02</small></a><a href="#collections"><span class="dot yellow"></span> Đời sống <small>02</small></a></div><div class="sidebar-end"><span class="sidebar-end-icon">✦</span><strong>Những khoảnh khắc đẹp</strong><p>Giữ cảm hứng luôn trong tầm mắt.</p></div></aside>
-<div class="main"><header class="topbar"><div class="breadcrumbs">Không gian của tôi <span>/</span> <b>Thư viện ảnh</b></div><div class="profile"><span class="status-dot"></span> Sẵn sàng ngoại tuyến <span class="avatar">PN</span></div></header>
-<main class="content"><section class="hero"><div class="hero-copy"><span class="overline">YOUR PERSONAL PHOTO SPACE</span><h1>Lưu giữ những<br><em>khoảnh khắc đẹp.</em></h1><p>Tất cả hình ảnh yêu thích trong một không gian gọn gàng, dễ tìm và dễ xem.</p><a class="btn btn-primary" href="#add-photo">＋ Thêm ảnh mới</a></div><div class="hero-art" aria-hidden="true"><img class="hero-back" src="assets/blooming-days.svg" alt=""><img class="hero-front" src="assets/coastal-dream.svg" alt=""><span class="spark">✳</span></div></section>
-<section class="summary" aria-label="Tổng quan thư viện"><div class="summary-item"><span class="summary-icon icon-one">▧</span><div><strong>12</strong><p>Hình ảnh</p></div></div><div class="summary-item"><span class="summary-icon icon-two">▤</span><div><strong>04</strong><p>Chủ đề</p></div></div><div class="summary-item"><span class="summary-icon icon-three">♡</span><div><strong>04</strong><p>Bộ sưu tập</p></div></div></section>
-<section class="library-section" id="gallery"><div class="section-head"><div><span class="overline">THƯ VIỆN ẢNH</span><h2>Tất cả hình ảnh <span class="count-badge">12 ảnh</span></h2><p>Chọn một chủ đề hoặc nhấn vào hình để xem chi tiết.</p></div><a href="#add-photo" class="quiet-action">＋ Thêm ảnh</a></div><div class="filter-wrap"><input class="filter-input" type="radio" id="filter-all" name="filter" checked><input class="filter-input" type="radio" id="filter-nature" name="filter" ><input class="filter-input" type="radio" id="filter-travel" name="filter" ><input class="filter-input" type="radio" id="filter-city" name="filter" ><input class="filter-input" type="radio" id="filter-life" name="filter" ><div class="filter-bar" role="group" aria-label="Lọc theo chủ đề"><label for="filter-all">Tất cả</label><label for="filter-nature">Thiên nhiên</label><label for="filter-travel">Du lịch</label><label for="filter-city">Thành phố</label><label for="filter-life">Đời sống</label></div><div class="gallery-grid"><article class="photo-card category-nature"><a class="photo-preview" href="#photo-1" aria-label="Xem ảnh Golden Hour"><img src="assets/golden-hour.svg" alt="Golden Hour" width="800" height="600" loading="lazy"><span class="view-indicator">↗</span></a><div class="photo-caption"><div><h3>Golden Hour</h3><p>Thiên nhiên</p></div><a href="assets/golden-hour.svg" download="golden-hour.svg" class="download-link" aria-label="Tải Golden Hour" title="Tải ảnh">↓</a></div></article>
-<article class="photo-card category-travel"><a class="photo-preview" href="#photo-2" aria-label="Xem ảnh Coastal Dream"><img src="assets/coastal-dream.svg" alt="Coastal Dream" width="800" height="600" loading="lazy"><span class="view-indicator">↗</span></a><div class="photo-caption"><div><h3>Coastal Dream</h3><p>Du lịch</p></div><a href="assets/coastal-dream.svg" download="coastal-dream.svg" class="download-link" aria-label="Tải Coastal Dream" title="Tải ảnh">↓</a></div></article>
-<article class="photo-card category-nature"><a class="photo-preview" href="#photo-3" aria-label="Xem ảnh Blooming Days"><img src="assets/blooming-days.svg" alt="Blooming Days" width="800" height="600" loading="lazy"><span class="view-indicator">↗</span></a><div class="photo-caption"><div><h3>Blooming Days</h3><p>Thiên nhiên</p></div><a href="assets/blooming-days.svg" download="blooming-days.svg" class="download-link" aria-label="Tải Blooming Days" title="Tải ảnh">↓</a></div></article>
-<article class="photo-card category-city"><a class="photo-preview" href="#photo-4" aria-label="Xem ảnh City Lights"><img src="assets/city-lights.svg" alt="City Lights" width="800" height="600" loading="lazy"><span class="view-indicator">↗</span></a><div class="photo-caption"><div><h3>City Lights</h3><p>Thành phố</p></div><a href="assets/city-lights.svg" download="city-lights.svg" class="download-link" aria-label="Tải City Lights" title="Tải ảnh">↓</a></div></article>
-<article class="photo-card category-travel"><a class="photo-preview" href="#photo-5" aria-label="Xem ảnh Mountain Air"><img src="assets/mountain-air.svg" alt="Mountain Air" width="800" height="600" loading="lazy"><span class="view-indicator">↗</span></a><div class="photo-caption"><div><h3>Mountain Air</h3><p>Du lịch</p></div><a href="assets/mountain-air.svg" download="mountain-air.svg" class="download-link" aria-label="Tải Mountain Air" title="Tải ảnh">↓</a></div></article>
-<article class="photo-card category-life"><a class="photo-preview" href="#photo-6" aria-label="Xem ảnh Coffee Moment"><img src="assets/coffee-moment.svg" alt="Coffee Moment" width="800" height="600" loading="lazy"><span class="view-indicator">↗</span></a><div class="photo-caption"><div><h3>Coffee Moment</h3><p>Đời sống</p></div><a href="assets/coffee-moment.svg" download="coffee-moment.svg" class="download-link" aria-label="Tải Coffee Moment" title="Tải ảnh">↓</a></div></article>
-<article class="photo-card category-travel"><a class="photo-preview" href="#photo-7" aria-label="Xem ảnh Desert Lines"><img src="assets/desert-lines.svg" alt="Desert Lines" width="800" height="600" loading="lazy"><span class="view-indicator">↗</span></a><div class="photo-caption"><div><h3>Desert Lines</h3><p>Du lịch</p></div><a href="assets/desert-lines.svg" download="desert-lines.svg" class="download-link" aria-label="Tải Desert Lines" title="Tải ảnh">↓</a></div></article>
-<article class="photo-card category-city"><a class="photo-preview" href="#photo-8" aria-label="Xem ảnh Blue Hour"><img src="assets/blue-hour.svg" alt="Blue Hour" width="800" height="600" loading="lazy"><span class="view-indicator">↗</span></a><div class="photo-caption"><div><h3>Blue Hour</h3><p>Thành phố</p></div><a href="assets/blue-hour.svg" download="blue-hour.svg" class="download-link" aria-label="Tải Blue Hour" title="Tải ảnh">↓</a></div></article>
-<article class="photo-card category-nature"><a class="photo-preview" href="#photo-9" aria-label="Xem ảnh Spring Garden"><img src="assets/spring-garden.svg" alt="Spring Garden" width="800" height="600" loading="lazy"><span class="view-indicator">↗</span></a><div class="photo-caption"><div><h3>Spring Garden</h3><p>Thiên nhiên</p></div><a href="assets/spring-garden.svg" download="spring-garden.svg" class="download-link" aria-label="Tải Spring Garden" title="Tải ảnh">↓</a></div></article>
-<article class="photo-card category-life"><a class="photo-preview" href="#photo-10" aria-label="Xem ảnh Urban Story"><img src="assets/urban-story.svg" alt="Urban Story" width="800" height="600" loading="lazy"><span class="view-indicator">↗</span></a><div class="photo-caption"><div><h3>Urban Story</h3><p>Đời sống</p></div><a href="assets/urban-story.svg" download="urban-story.svg" class="download-link" aria-label="Tải Urban Story" title="Tải ảnh">↓</a></div></article>
-<article class="photo-card category-nature"><a class="photo-preview" href="#photo-11" aria-label="Xem ảnh Quiet Lake"><img src="assets/quiet-lake.svg" alt="Quiet Lake" width="800" height="600" loading="lazy"><span class="view-indicator">↗</span></a><div class="photo-caption"><div><h3>Quiet Lake</h3><p>Thiên nhiên</p></div><a href="assets/quiet-lake.svg" download="quiet-lake.svg" class="download-link" aria-label="Tải Quiet Lake" title="Tải ảnh">↓</a></div></article>
-<article class="photo-card category-travel"><a class="photo-preview" href="#photo-12" aria-label="Xem ảnh Weekend Trip"><img src="assets/weekend-trip.svg" alt="Weekend Trip" width="800" height="600" loading="lazy"><span class="view-indicator">↗</span></a><div class="photo-caption"><div><h3>Weekend Trip</h3><p>Du lịch</p></div><a href="assets/weekend-trip.svg" download="weekend-trip.svg" class="download-link" aria-label="Tải Weekend Trip" title="Tải ảnh">↓</a></div></article></div></div></section>
-<section class="collections-section" id="collections"><div class="section-head"><div><span class="overline">BỘ SƯU TẬP</span><h2>Góc ảnh yêu thích</h2><p>Những câu chuyện được sắp xếp theo từng chủ đề.</p></div></div><div class="collection-grid"><a class="collection-tile tile-travel" href="#gallery"><span>04 HÌNH ẢNH</span><h3>Du lịch</h3><p>Những chuyến đi đáng nhớ</p><b>↗</b></a><a class="collection-tile tile-nature" href="#gallery"><span>04 HÌNH ẢNH</span><h3>Thiên nhiên</h3><p>Sắc màu của đất trời</p><b>↗</b></a><a class="collection-tile tile-city" href="#gallery"><span>02 HÌNH ẢNH</span><h3>Thành phố</h3><p>Nhịp sống phố thị</p><b>↗</b></a><a class="collection-tile tile-life" href="#gallery"><span>02 HÌNH ẢNH</span><h3>Đời sống</h3><p>Điều giản dị quanh ta</p><b>↗</b></a></div></section>
-<section class="form-section" id="add-photo"><div class="section-head"><div><span class="overline">THÊM ẢNH</span><h2>Thông tin hình ảnh</h2><p>Điền thông tin và gửi yêu cầu thêm ảnh vào thư viện.</p></div></div><div class="form-layout"><form class="photo-form" action="form-result.html" method="get"><div class="field"><label for="photo-file">Chọn hình ảnh <span>*</span></label><div class="file-box"><span class="file-symbol">↥</span><div><strong>Chọn ảnh từ thiết bị</strong><small>PNG, JPG, WEBP hoặc SVG</small></div><input type="file" id="photo-file" name="photo" accept="image/*" required></div></div><div class="field-row"><div class="field"><label for="photo-title">Tên ảnh <span>*</span></label><input id="photo-title" name="title" type="text" placeholder="Nhập tên hình ảnh" minlength="2" maxlength="80" required></div><div class="field"><label for="photo-category">Chủ đề <span>*</span></label><select id="photo-category" name="category" required><option value="" disabled selected>Chọn chủ đề</option><option>Thiên nhiên</option><option>Du lịch</option><option>Thành phố</option><option>Đời sống</option></select></div></div><div class="field-row"><div class="field"><label for="photo-date">Ngày chụp</label><input id="photo-date" name="date" type="date"></div><div class="field"><label for="photo-author">Người chụp</label><input id="photo-author" name="author" type="text" placeholder="Tên người chụp"></div></div><div class="field"><label for="photo-description">Mô tả</label><textarea id="photo-description" name="description" rows="4" maxlength="500" placeholder="Thêm một vài dòng về bức ảnh..."></textarea></div><fieldset class="privacy-field"><legend>Chế độ hiển thị</legend><label><input type="radio" name="visibility" value="private" checked> Cá nhân</label><label><input type="radio" name="visibility" value="public"> Công khai</label></fieldset><div class="form-actions"><button type="reset" class="btn btn-secondary">Làm mới</button><button type="submit" class="btn btn-primary">Gửi thông tin ↗</button></div></form><aside class="form-aside"><div class="aside-illustration"><img src="assets/quiet-lake.svg" alt="Phong cảnh hồ nước"></div><h3>Thêm một kỷ niệm mới</h3><p>Mỗi bức ảnh đều lưu giữ một câu chuyện riêng. Hãy đặt tên và mô tả để dễ dàng nhận ra khoảnh khắc đó.</p></aside></div></section>
-<footer class="footer"><span>◈ phot<b>nest</b></span><span>Không gian ảnh cá nhân</span></footer>
-</main></div></div>
-<section class="modal" id="photo-1" aria-label="Chi tiết Golden Hour"><a class="modal-shade" href="#gallery" aria-label="Đóng"></a><div class="modal-window"><a class="modal-close" href="#gallery" aria-label="Đóng">×</a><img src="assets/golden-hour.svg" alt="Golden Hour"><div class="modal-meta"><div><span class="overline">CHI TIẾT ẢNH</span><h2>Golden Hour</h2><p>Thiên nhiên · SVG</p></div><a href="assets/golden-hour.svg" download="golden-hour.svg" class="btn btn-primary">↓ Tải ảnh</a></div></div></section>
-<section class="modal" id="photo-2" aria-label="Chi tiết Coastal Dream"><a class="modal-shade" href="#gallery" aria-label="Đóng"></a><div class="modal-window"><a class="modal-close" href="#gallery" aria-label="Đóng">×</a><img src="assets/coastal-dream.svg" alt="Coastal Dream"><div class="modal-meta"><div><span class="overline">CHI TIẾT ẢNH</span><h2>Coastal Dream</h2><p>Du lịch · SVG</p></div><a href="assets/coastal-dream.svg" download="coastal-dream.svg" class="btn btn-primary">↓ Tải ảnh</a></div></div></section>
-<section class="modal" id="photo-3" aria-label="Chi tiết Blooming Days"><a class="modal-shade" href="#gallery" aria-label="Đóng"></a><div class="modal-window"><a class="modal-close" href="#gallery" aria-label="Đóng">×</a><img src="assets/blooming-days.svg" alt="Blooming Days"><div class="modal-meta"><div><span class="overline">CHI TIẾT ẢNH</span><h2>Blooming Days</h2><p>Thiên nhiên · SVG</p></div><a href="assets/blooming-days.svg" download="blooming-days.svg" class="btn btn-primary">↓ Tải ảnh</a></div></div></section>
-<section class="modal" id="photo-4" aria-label="Chi tiết City Lights"><a class="modal-shade" href="#gallery" aria-label="Đóng"></a><div class="modal-window"><a class="modal-close" href="#gallery" aria-label="Đóng">×</a><img src="assets/city-lights.svg" alt="City Lights"><div class="modal-meta"><div><span class="overline">CHI TIẾT ẢNH</span><h2>City Lights</h2><p>Thành phố · SVG</p></div><a href="assets/city-lights.svg" download="city-lights.svg" class="btn btn-primary">↓ Tải ảnh</a></div></div></section>
-<section class="modal" id="photo-5" aria-label="Chi tiết Mountain Air"><a class="modal-shade" href="#gallery" aria-label="Đóng"></a><div class="modal-window"><a class="modal-close" href="#gallery" aria-label="Đóng">×</a><img src="assets/mountain-air.svg" alt="Mountain Air"><div class="modal-meta"><div><span class="overline">CHI TIẾT ẢNH</span><h2>Mountain Air</h2><p>Du lịch · SVG</p></div><a href="assets/mountain-air.svg" download="mountain-air.svg" class="btn btn-primary">↓ Tải ảnh</a></div></div></section>
-<section class="modal" id="photo-6" aria-label="Chi tiết Coffee Moment"><a class="modal-shade" href="#gallery" aria-label="Đóng"></a><div class="modal-window"><a class="modal-close" href="#gallery" aria-label="Đóng">×</a><img src="assets/coffee-moment.svg" alt="Coffee Moment"><div class="modal-meta"><div><span class="overline">CHI TIẾT ẢNH</span><h2>Coffee Moment</h2><p>Đời sống · SVG</p></div><a href="assets/coffee-moment.svg" download="coffee-moment.svg" class="btn btn-primary">↓ Tải ảnh</a></div></div></section>
-<section class="modal" id="photo-7" aria-label="Chi tiết Desert Lines"><a class="modal-shade" href="#gallery" aria-label="Đóng"></a><div class="modal-window"><a class="modal-close" href="#gallery" aria-label="Đóng">×</a><img src="assets/desert-lines.svg" alt="Desert Lines"><div class="modal-meta"><div><span class="overline">CHI TIẾT ẢNH</span><h2>Desert Lines</h2><p>Du lịch · SVG</p></div><a href="assets/desert-lines.svg" download="desert-lines.svg" class="btn btn-primary">↓ Tải ảnh</a></div></div></section>
-<section class="modal" id="photo-8" aria-label="Chi tiết Blue Hour"><a class="modal-shade" href="#gallery" aria-label="Đóng"></a><div class="modal-window"><a class="modal-close" href="#gallery" aria-label="Đóng">×</a><img src="assets/blue-hour.svg" alt="Blue Hour"><div class="modal-meta"><div><span class="overline">CHI TIẾT ẢNH</span><h2>Blue Hour</h2><p>Thành phố · SVG</p></div><a href="assets/blue-hour.svg" download="blue-hour.svg" class="btn btn-primary">↓ Tải ảnh</a></div></div></section>
-<section class="modal" id="photo-9" aria-label="Chi tiết Spring Garden"><a class="modal-shade" href="#gallery" aria-label="Đóng"></a><div class="modal-window"><a class="modal-close" href="#gallery" aria-label="Đóng">×</a><img src="assets/spring-garden.svg" alt="Spring Garden"><div class="modal-meta"><div><span class="overline">CHI TIẾT ẢNH</span><h2>Spring Garden</h2><p>Thiên nhiên · SVG</p></div><a href="assets/spring-garden.svg" download="spring-garden.svg" class="btn btn-primary">↓ Tải ảnh</a></div></div></section>
-<section class="modal" id="photo-10" aria-label="Chi tiết Urban Story"><a class="modal-shade" href="#gallery" aria-label="Đóng"></a><div class="modal-window"><a class="modal-close" href="#gallery" aria-label="Đóng">×</a><img src="assets/urban-story.svg" alt="Urban Story"><div class="modal-meta"><div><span class="overline">CHI TIẾT ẢNH</span><h2>Urban Story</h2><p>Đời sống · SVG</p></div><a href="assets/urban-story.svg" download="urban-story.svg" class="btn btn-primary">↓ Tải ảnh</a></div></div></section>
-<section class="modal" id="photo-11" aria-label="Chi tiết Quiet Lake"><a class="modal-shade" href="#gallery" aria-label="Đóng"></a><div class="modal-window"><a class="modal-close" href="#gallery" aria-label="Đóng">×</a><img src="assets/quiet-lake.svg" alt="Quiet Lake"><div class="modal-meta"><div><span class="overline">CHI TIẾT ẢNH</span><h2>Quiet Lake</h2><p>Thiên nhiên · SVG</p></div><a href="assets/quiet-lake.svg" download="quiet-lake.svg" class="btn btn-primary">↓ Tải ảnh</a></div></div></section>
-<section class="modal" id="photo-12" aria-label="Chi tiết Weekend Trip"><a class="modal-shade" href="#gallery" aria-label="Đóng"></a><div class="modal-window"><a class="modal-close" href="#gallery" aria-label="Đóng">×</a><img src="assets/weekend-trip.svg" alt="Weekend Trip"><div class="modal-meta"><div><span class="overline">CHI TIẾT ẢNH</span><h2>Weekend Trip</h2><p>Du lịch · SVG</p></div><a href="assets/weekend-trip.svg" download="weekend-trip.svg" class="btn btn-primary">↓ Tải ảnh</a></div></div></section>
-</body></html>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Cosmos Archive — Thư viện hình minh họa thiên văn" name="description"/>
+  <title>
+   Cosmos Archive | Thư viện thiên văn
+  </title>
+  <link href="styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip-link" href="#gallery">
+   Đến thư viện ảnh
+  </a>
+  <div class="app">
+   <div class="main">
+    <header class="topbar">
+     <div class="topbar-inner">
+      <a class="brand" href="index.html">
+       <span aria-hidden="true" class="brand-icon">
+        ◈
+       </span>
+       <span>
+        Cosmos
+        <b>
+         Archive
+        </b>
+        <small>
+         THƯ VIỆN THIÊN VĂN
+        </small>
+       </span>
+      </a>
+      <nav aria-label="Điều hướng" class="nav-links">
+       <a href="#gallery">
+        Khám phá
+       </a>
+       <a href="#collections">
+        Bộ sưu tập
+       </a>
+       <a href="#add-photo">
+        Thêm ảnh
+       </a>
+      </nav>
+      <span class="profile">
+       <span class="status-dot">
+       </span>
+       Ngoại tuyến
+      </span>
+     </div>
+    </header>
+    <main class="content">
+     <section class="hero">
+      <div class="hero-copy">
+       <span class="overline">
+        KHÔNG GIAN &amp; THIÊN VĂN
+       </span>
+       <h1>
+        Khám phá vũ trụ
+        <br/>
+        <em>
+         qua từng khung hình.
+        </em>
+       </h1>
+       <p>
+        Một kho hình minh họa dành cho người yêu thiên văn, từ Hệ Mặt Trời đến những hành trình thám hiểm.
+       </p>
+       <a class="btn btn-primary" href="#gallery">
+        Khám phá thư viện →
+       </a>
+      </div>
+      <div aria-hidden="true" class="hero-art">
+       <img alt="" src="assets/saturn.svg"/>
+       <span class="hero-tag">
+        CA03 / HỆ MẶT TRỜI
+       </span>
+      </div>
+     </section>
+     <section aria-label="Tổng quan thư viện" class="summary">
+      <div class="summary-item">
+       <span class="summary-icon icon-one">
+        ▧
+       </span>
+       <div>
+        <strong>
+         12
+        </strong>
+        <p>
+         Hình minh họa
+        </p>
+       </div>
+      </div>
+      <div class="summary-item">
+       <span class="summary-icon icon-two">
+        ▤
+       </span>
+       <div>
+        <strong>
+         04
+        </strong>
+        <p>
+         Chủ đề
+        </p>
+       </div>
+      </div>
+      <div class="summary-item">
+       <span class="summary-icon icon-three">
+        ♡
+       </span>
+       <div>
+        <strong>
+         04
+        </strong>
+        <p>
+         Bộ sưu tập
+        </p>
+       </div>
+      </div>
+     </section>
+     <section class="library-section" id="gallery">
+      <div class="section-head">
+       <div>
+        <span class="overline">
+         THƯ VIỆN ẢNH
+        </span>
+        <h2>
+         Kho lưu trữ hình ảnh
+        </h2>
+        <p>
+         Chọn chủ đề để xem các hình minh họa tương ứng. Tổng thư viện: 12 mục.
+        </p>
+       </div>
+       <a class="quiet-action" href="#add-photo">
+        ＋ Thêm ảnh
+       </a>
+      </div>
+      <div class="filter-wrap">
+       <input checked="" class="filter-input" id="filter-all" name="filter" type="radio"/>
+       <input class="filter-input" id="filter-solar" name="filter" type="radio"/>
+       <input class="filter-input" id="filter-galaxy" name="filter" type="radio"/>
+       <input class="filter-input" id="filter-nebula" name="filter" type="radio"/>
+       <input class="filter-input" id="filter-exploration" name="filter" type="radio"/>
+       <div aria-label="Lọc theo chủ đề" class="filter-bar" role="group">
+        <label for="filter-all">
+         Tất cả
+        </label>
+        <label for="filter-solar">
+         Hệ Mặt Trời
+        </label>
+        <label for="filter-galaxy">
+         Thiên hà
+        </label>
+        <label for="filter-nebula">
+         Tinh vân
+        </label>
+        <label for="filter-exploration">
+         Thám hiểm
+        </label>
+       </div>
+       <div class="gallery-grid">
+        <article class="photo-card category-solar" data-category="solar">
+         <a aria-label="Xem chi tiết Mặt Trăng" class="photo-preview" href="#photo-1">
+          <img alt="Minh họa Mặt Trăng" height="600" loading="lazy" src="assets/moon.svg" width="960"/>
+          <span class="view-indicator">
+           ↗
+          </span>
+         </a>
+         <div class="photo-caption">
+          <div>
+           <h3>
+            Mặt Trăng
+           </h3>
+           <p>
+            CA01 · Hệ Mặt Trời
+           </p>
+          </div>
+          <a aria-label="Tải minh họa Mặt Trăng" class="download-link" download="moon.svg" href="assets/moon.svg" title="Tải ảnh">
+           ↓
+          </a>
+         </div>
+        </article>
+        <article class="photo-card category-solar" data-category="solar">
+         <a aria-label="Xem chi tiết Sao Hỏa" class="photo-preview" href="#photo-2">
+          <img alt="Minh họa Sao Hỏa" height="600" loading="lazy" src="assets/mars.svg" width="960"/>
+          <span class="view-indicator">
+           ↗
+          </span>
+         </a>
+         <div class="photo-caption">
+          <div>
+           <h3>
+            Sao Hỏa
+           </h3>
+           <p>
+            CA02 · Hệ Mặt Trời
+           </p>
+          </div>
+          <a aria-label="Tải minh họa Sao Hỏa" class="download-link" download="mars.svg" href="assets/mars.svg" title="Tải ảnh">
+           ↓
+          </a>
+         </div>
+        </article>
+        <article class="photo-card category-solar" data-category="solar">
+         <a aria-label="Xem chi tiết Sao Thổ" class="photo-preview" href="#photo-3">
+          <img alt="Minh họa Sao Thổ" height="600" loading="lazy" src="assets/saturn.svg" width="960"/>
+          <span class="view-indicator">
+           ↗
+          </span>
+         </a>
+         <div class="photo-caption">
+          <div>
+           <h3>
+            Sao Thổ
+           </h3>
+           <p>
+            CA03 · Hệ Mặt Trời
+           </p>
+          </div>
+          <a aria-label="Tải minh họa Sao Thổ" class="download-link" download="saturn.svg" href="assets/saturn.svg" title="Tải ảnh">
+           ↓
+          </a>
+         </div>
+        </article>
+        <article class="photo-card category-galaxy" data-category="galaxy">
+         <a aria-label="Xem chi tiết Thiên hà Tiên Nữ" class="photo-preview" href="#photo-4">
+          <img alt="Minh họa Thiên hà Tiên Nữ" height="600" loading="lazy" src="assets/andromeda.svg" width="960"/>
+          <span class="view-indicator">
+           ↗
+          </span>
+         </a>
+         <div class="photo-caption">
+          <div>
+           <h3>
+            Thiên hà Tiên Nữ
+           </h3>
+           <p>
+            CA04 · Thiên hà
+           </p>
+          </div>
+          <a aria-label="Tải minh họa Thiên hà Tiên Nữ" class="download-link" download="andromeda.svg" href="assets/andromeda.svg" title="Tải ảnh">
+           ↓
+          </a>
+         </div>
+        </article>
+        <article class="photo-card category-galaxy" data-category="galaxy">
+         <a aria-label="Xem chi tiết Thiên hà Xoáy Nước" class="photo-preview" href="#photo-5">
+          <img alt="Minh họa Thiên hà Xoáy Nước" height="600" loading="lazy" src="assets/whirlpool.svg" width="960"/>
+          <span class="view-indicator">
+           ↗
+          </span>
+         </a>
+         <div class="photo-caption">
+          <div>
+           <h3>
+            Thiên hà Xoáy Nước
+           </h3>
+           <p>
+            CA05 · Thiên hà
+           </p>
+          </div>
+          <a aria-label="Tải minh họa Thiên hà Xoáy Nước" class="download-link" download="whirlpool.svg" href="assets/whirlpool.svg" title="Tải ảnh">
+           ↓
+          </a>
+         </div>
+        </article>
+        <article class="photo-card category-galaxy" data-category="galaxy">
+         <a aria-label="Xem chi tiết Dải Ngân Hà" class="photo-preview" href="#photo-6">
+          <img alt="Minh họa Dải Ngân Hà" height="600" loading="lazy" src="assets/milky-way.svg" width="960"/>
+          <span class="view-indicator">
+           ↗
+          </span>
+         </a>
+         <div class="photo-caption">
+          <div>
+           <h3>
+            Dải Ngân Hà
+           </h3>
+           <p>
+            CA06 · Thiên hà
+           </p>
+          </div>
+          <a aria-label="Tải minh họa Dải Ngân Hà" class="download-link" download="milky-way.svg" href="assets/milky-way.svg" title="Tải ảnh">
+           ↓
+          </a>
+         </div>
+        </article>
+        <article class="photo-card category-nebula" data-category="nebula">
+         <a aria-label="Xem chi tiết Tinh vân Orion" class="photo-preview" href="#photo-7">
+          <img alt="Minh họa Tinh vân Orion" height="600" loading="lazy" src="assets/orion.svg" width="960"/>
+          <span class="view-indicator">
+           ↗
+          </span>
+         </a>
+         <div class="photo-caption">
+          <div>
+           <h3>
+            Tinh vân Orion
+           </h3>
+           <p>
+            CA07 · Tinh vân
+           </p>
+          </div>
+          <a aria-label="Tải minh họa Tinh vân Orion" class="download-link" download="orion.svg" href="assets/orion.svg" title="Tải ảnh">
+           ↓
+          </a>
+         </div>
+        </article>
+        <article class="photo-card category-nebula" data-category="nebula">
+         <a aria-label="Xem chi tiết Tinh vân Đại Bàng" class="photo-preview" href="#photo-8">
+          <img alt="Minh họa Tinh vân Đại Bàng" height="600" loading="lazy" src="assets/eagle.svg" width="960"/>
+          <span class="view-indicator">
+           ↗
+          </span>
+         </a>
+         <div class="photo-caption">
+          <div>
+           <h3>
+            Tinh vân Đại Bàng
+           </h3>
+           <p>
+            CA08 · Tinh vân
+           </p>
+          </div>
+          <a aria-label="Tải minh họa Tinh vân Đại Bàng" class="download-link" download="eagle.svg" href="assets/eagle.svg" title="Tải ảnh">
+           ↓
+          </a>
+         </div>
+        </article>
+        <article class="photo-card category-nebula" data-category="nebula">
+         <a aria-label="Xem chi tiết Tinh vân Vành Khuyên" class="photo-preview" href="#photo-9">
+          <img alt="Minh họa Tinh vân Vành Khuyên" height="600" loading="lazy" src="assets/ring-nebula.svg" width="960"/>
+          <span class="view-indicator">
+           ↗
+          </span>
+         </a>
+         <div class="photo-caption">
+          <div>
+           <h3>
+            Tinh vân Vành Khuyên
+           </h3>
+           <p>
+            CA09 · Tinh vân
+           </p>
+          </div>
+          <a aria-label="Tải minh họa Tinh vân Vành Khuyên" class="download-link" download="ring-nebula.svg" href="assets/ring-nebula.svg" title="Tải ảnh">
+           ↓
+          </a>
+         </div>
+        </article>
+        <article class="photo-card category-exploration" data-category="exploration">
+         <a aria-label="Xem chi tiết Trạm không gian" class="photo-preview" href="#photo-10">
+          <img alt="Minh họa Trạm không gian" height="600" loading="lazy" src="assets/space-station.svg" width="960"/>
+          <span class="view-indicator">
+           ↗
+          </span>
+         </a>
+         <div class="photo-caption">
+          <div>
+           <h3>
+            Trạm không gian
+           </h3>
+           <p>
+            CA10 · Thám hiểm
+           </p>
+          </div>
+          <a aria-label="Tải minh họa Trạm không gian" class="download-link" download="space-station.svg" href="assets/space-station.svg" title="Tải ảnh">
+           ↓
+          </a>
+         </div>
+        </article>
+        <article class="photo-card category-exploration" data-category="exploration">
+         <a aria-label="Xem chi tiết Robot thám hiểm Sao Hỏa" class="photo-preview" href="#photo-11">
+          <img alt="Minh họa Robot thám hiểm Sao Hỏa" height="600" loading="lazy" src="assets/mars-rover.svg" width="960"/>
+          <span class="view-indicator">
+           ↗
+          </span>
+         </a>
+         <div class="photo-caption">
+          <div>
+           <h3>
+            Robot thám hiểm Sao Hỏa
+           </h3>
+           <p>
+            CA11 · Thám hiểm
+           </p>
+          </div>
+          <a aria-label="Tải minh họa Robot thám hiểm Sao Hỏa" class="download-link" download="mars-rover.svg" href="assets/mars-rover.svg" title="Tải ảnh">
+           ↓
+          </a>
+         </div>
+        </article>
+        <article class="photo-card category-exploration" data-category="exploration">
+         <a aria-label="Xem chi tiết Kính thiên văn không gian" class="photo-preview" href="#photo-12">
+          <img alt="Minh họa Kính thiên văn không gian" height="600" loading="lazy" src="assets/space-telescope.svg" width="960"/>
+          <span class="view-indicator">
+           ↗
+          </span>
+         </a>
+         <div class="photo-caption">
+          <div>
+           <h3>
+            Kính thiên văn không gian
+           </h3>
+           <p>
+            CA12 · Thám hiểm
+           </p>
+          </div>
+          <a aria-label="Tải minh họa Kính thiên văn không gian" class="download-link" download="space-telescope.svg" href="assets/space-telescope.svg" title="Tải ảnh">
+           ↓
+          </a>
+         </div>
+        </article>
+       </div>
+      </div>
+     </section>
+     <section class="collections-section" id="collections">
+      <div class="section-head">
+       <div>
+        <span class="overline">
+         BỘ SƯU TẬP
+        </span>
+        <h2>
+         Bốn góc nhìn về vũ trụ
+        </h2>
+        <p>
+         Mỗi bộ sưu tập gồm ba hình minh họa. Chọn chủ đề tương ứng trong thư viện để khám phá.
+        </p>
+       </div>
+      </div>
+      <div class="collection-grid">
+       <a class="collection-tile tile-solar" href="#gallery">
+        <span>
+         03 HÌNH MINH HỌA
+        </span>
+        <h3>
+         Hệ Mặt Trời
+        </h3>
+        <p>
+         Các thiên thể gần Trái Đất
+        </p>
+        <b>
+         ↗
+        </b>
+       </a>
+       <a class="collection-tile tile-galaxy" href="#gallery">
+        <span>
+         03 HÌNH MINH HỌA
+        </span>
+        <h3>
+         Thiên hà
+        </h3>
+        <p>
+         Những hệ sao rộng lớn
+        </p>
+        <b>
+         ↗
+        </b>
+       </a>
+       <a class="collection-tile tile-nebula" href="#gallery">
+        <span>
+         03 HÌNH MINH HỌA
+        </span>
+        <h3>
+         Tinh vân
+        </h3>
+        <p>
+         Khí, bụi và sự hình thành sao
+        </p>
+        <b>
+         ↗
+        </b>
+       </a>
+       <a class="collection-tile tile-exploration" href="#gallery">
+        <span>
+         03 HÌNH MINH HỌA
+        </span>
+        <h3>
+         Thám hiểm
+        </h3>
+        <p>
+         Công nghệ khám phá không gian
+        </p>
+        <b>
+         ↗
+        </b>
+       </a>
+      </div>
+     </section>
+     <section class="form-section" id="add-photo">
+      <div class="section-head">
+       <div>
+        <span class="overline">
+         THÊM ẢNH
+        </span>
+        <h2>
+         Ghi nhận hình minh họa
+        </h2>
+        <p>
+         Nhập thông tin mẫu về hình ảnh thiên văn. Biểu mẫu không tải tệp lên hay lưu dữ liệu.
+        </p>
+       </div>
+      </div>
+      <div class="form-layout">
+       <form action="form-result.html" class="photo-form" method="get">
+        <div class="field">
+         <label for="photo-file">
+          Chọn hình ảnh
+          <span>
+           *
+          </span>
+         </label>
+         <div class="file-box">
+          <span class="file-symbol">
+           ↥
+          </span>
+          <div>
+           <strong>
+            Chọn ảnh từ thiết bị
+           </strong>
+           <small>
+            PNG, JPG, WEBP hoặc SVG
+           </small>
+          </div>
+          <input accept="image/*" id="photo-file" name="photo" required="" type="file"/>
+         </div>
+        </div>
+        <div class="field-row">
+         <div class="field">
+          <label for="photo-title">
+           Tên ảnh
+           <span>
+            *
+           </span>
+          </label>
+          <input id="photo-title" maxlength="80" minlength="2" name="title" placeholder="Nhập tên hình ảnh" required="" type="text"/>
+         </div>
+         <div class="field">
+          <label for="photo-category">
+           Chủ đề
+           <span>
+            *
+           </span>
+          </label>
+          <select id="photo-category" name="category" required="">
+           <option disabled="" selected="" value="">
+            Chọn chủ đề
+           </option>
+           <option>
+            Hệ Mặt Trời
+           </option>
+           <option>
+            Thiên hà
+           </option>
+           <option>
+            Tinh vân
+           </option>
+           <option>
+            Thám hiểm
+           </option>
+          </select>
+         </div>
+        </div>
+        <div class="field-row">
+         <div class="field">
+          <label for="photo-date">
+           Ngày tạo hoặc quan sát
+          </label>
+          <input id="photo-date" name="date" type="date"/>
+         </div>
+         <div class="field">
+          <label for="photo-author">
+           Tác giả / nguồn
+          </label>
+          <input id="photo-author" name="author" placeholder="Tên tác giả hoặc nguồn ảnh" type="text"/>
+         </div>
+        </div>
+        <div class="field">
+         <label for="photo-description">
+          Mô tả
+         </label>
+         <textarea id="photo-description" maxlength="500" name="description" placeholder="Mô tả đối tượng và nội dung hình minh họa..." rows="4"></textarea>
+        </div>
+        <fieldset class="privacy-field">
+         <legend>
+          Loại hình ảnh (thông tin mô tả)
+         </legend>
+         <label>
+          <input checked="" name="image-type" type="radio" value="illustration"/>
+          Minh họa
+         </label>
+         <label>
+          <input name="image-type" type="radio" value="observation"/>
+          Ảnh quan sát
+         </label>
+        </fieldset>
+        <div class="form-actions">
+         <button class="btn btn-secondary" type="reset">
+          Làm mới
+         </button>
+         <button class="btn btn-primary" type="submit">
+          Gửi thông tin ↗
+         </button>
+        </div>
+       </form>
+       <aside class="form-aside">
+        <div class="aside-illustration">
+         <img alt="Minh họa tinh vân Orion" src="assets/orion.svg"/>
+        </div>
+        <h3>
+         Lưu ý về tài nguyên
+        </h3>
+        <p>
+         Các hình SVG trong thư viện là minh họa tự tạo. Khi ghi nhận ảnh khác, hãy nêu rõ tác giả hoặc nguồn. Không nhập thông tin nhạy cảm.
+        </p>
+       </aside>
+      </div>
+     </section>
+     <footer class="footer">
+      <span>
+       Cosmos Archive · Thư viện thiên văn
+      </span>
+      <span>
+       HTML5 &amp; CSS · Dữ liệu minh họa tĩnh
+      </span>
+     </footer>
+    </main>
+   </div>
+  </div>
+  <section aria-label="Chi tiết Mặt Trăng" class="modal" id="photo-1">
+   <a aria-label="Đóng" class="modal-shade" href="#gallery">
+   </a>
+   <div class="modal-window">
+    <a aria-label="Đóng" class="modal-close" href="#gallery">
+     ×
+    </a>
+    <img alt="Minh họa Mặt Trăng" src="assets/moon.svg"/>
+    <div class="modal-meta">
+     <div>
+      <span class="overline">
+       CHI TIẾT ẢNH
+      </span>
+      <h2>
+       Mặt Trăng
+      </h2>
+      <p>
+       CA01 · Hệ Mặt Trời · SVG
+      </p>
+      <p class="description">
+       Vệ tinh tự nhiên của Trái Đất, có bề mặt nhiều hố va chạm. Hình minh họa tự tạo, không phải ảnh quan sát.
+      </p>
+     </div>
+     <a class="btn btn-primary" download="moon.svg" href="assets/moon.svg">
+      ↓ Tải ảnh
+     </a>
+    </div>
+   </div>
+  </section>
+  <section aria-label="Chi tiết Sao Hỏa" class="modal" id="photo-2">
+   <a aria-label="Đóng" class="modal-shade" href="#gallery">
+   </a>
+   <div class="modal-window">
+    <a aria-label="Đóng" class="modal-close" href="#gallery">
+     ×
+    </a>
+    <img alt="Minh họa Sao Hỏa" src="assets/mars.svg"/>
+    <div class="modal-meta">
+     <div>
+      <span class="overline">
+       CHI TIẾT ẢNH
+      </span>
+      <h2>
+       Sao Hỏa
+      </h2>
+      <p>
+       CA02 · Hệ Mặt Trời · SVG
+      </p>
+      <p class="description">
+       Hành tinh đá có bề mặt màu đỏ đặc trưng do các oxit sắt. Hình minh họa tự tạo, không phải ảnh quan sát.
+      </p>
+     </div>
+     <a class="btn btn-primary" download="mars.svg" href="assets/mars.svg">
+      ↓ Tải ảnh
+     </a>
+    </div>
+   </div>
+  </section>
+  <section aria-label="Chi tiết Sao Thổ" class="modal" id="photo-3">
+   <a aria-label="Đóng" class="modal-shade" href="#gallery">
+   </a>
+   <div class="modal-window">
+    <a aria-label="Đóng" class="modal-close" href="#gallery">
+     ×
+    </a>
+    <img alt="Minh họa Sao Thổ" src="assets/saturn.svg"/>
+    <div class="modal-meta">
+     <div>
+      <span class="overline">
+       CHI TIẾT ẢNH
+      </span>
+      <h2>
+       Sao Thổ
+      </h2>
+      <p>
+       CA03 · Hệ Mặt Trời · SVG
+      </p>
+      <p class="description">
+       Hành tinh khí khổng lồ nổi bật với hệ vành đai bao quanh. Hình minh họa tự tạo, không phải ảnh quan sát.
+      </p>
+     </div>
+     <a class="btn btn-primary" download="saturn.svg" href="assets/saturn.svg">
+      ↓ Tải ảnh
+     </a>
+    </div>
+   </div>
+  </section>
+  <section aria-label="Chi tiết Thiên hà Tiên Nữ" class="modal" id="photo-4">
+   <a aria-label="Đóng" class="modal-shade" href="#gallery">
+   </a>
+   <div class="modal-window">
+    <a aria-label="Đóng" class="modal-close" href="#gallery">
+     ×
+    </a>
+    <img alt="Minh họa Thiên hà Tiên Nữ" src="assets/andromeda.svg"/>
+    <div class="modal-meta">
+     <div>
+      <span class="overline">
+       CHI TIẾT ẢNH
+      </span>
+      <h2>
+       Thiên hà Tiên Nữ
+      </h2>
+      <p>
+       CA04 · Thiên hà · SVG
+      </p>
+      <p class="description">
+       Thiên hà xoắn ốc lớn thuộc Nhóm Địa phương. Hình minh họa tự tạo, không phải ảnh quan sát.
+      </p>
+     </div>
+     <a class="btn btn-primary" download="andromeda.svg" href="assets/andromeda.svg">
+      ↓ Tải ảnh
+     </a>
+    </div>
+   </div>
+  </section>
+  <section aria-label="Chi tiết Thiên hà Xoáy Nước" class="modal" id="photo-5">
+   <a aria-label="Đóng" class="modal-shade" href="#gallery">
+   </a>
+   <div class="modal-window">
+    <a aria-label="Đóng" class="modal-close" href="#gallery">
+     ×
+    </a>
+    <img alt="Minh họa Thiên hà Xoáy Nước" src="assets/whirlpool.svg"/>
+    <div class="modal-meta">
+     <div>
+      <span class="overline">
+       CHI TIẾT ẢNH
+      </span>
+      <h2>
+       Thiên hà Xoáy Nước
+      </h2>
+      <p>
+       CA05 · Thiên hà · SVG
+      </p>
+      <p class="description">
+       Thiên hà với các nhánh xoắn ốc nổi bật. Hình minh họa tự tạo, không phải ảnh quan sát.
+      </p>
+     </div>
+     <a class="btn btn-primary" download="whirlpool.svg" href="assets/whirlpool.svg">
+      ↓ Tải ảnh
+     </a>
+    </div>
+   </div>
+  </section>
+  <section aria-label="Chi tiết Dải Ngân Hà" class="modal" id="photo-6">
+   <a aria-label="Đóng" class="modal-shade" href="#gallery">
+   </a>
+   <div class="modal-window">
+    <a aria-label="Đóng" class="modal-close" href="#gallery">
+     ×
+    </a>
+    <img alt="Minh họa Dải Ngân Hà" src="assets/milky-way.svg"/>
+    <div class="modal-meta">
+     <div>
+      <span class="overline">
+       CHI TIẾT ẢNH
+      </span>
+      <h2>
+       Dải Ngân Hà
+      </h2>
+      <p>
+       CA06 · Thiên hà · SVG
+      </p>
+      <p class="description">
+       Thiên hà chứa Hệ Mặt Trời; nhìn từ Trái Đất như một dải sao trên bầu trời. Hình minh họa tự tạo, không phải ảnh quan sát.
+      </p>
+     </div>
+     <a class="btn btn-primary" download="milky-way.svg" href="assets/milky-way.svg">
+      ↓ Tải ảnh
+     </a>
+    </div>
+   </div>
+  </section>
+  <section aria-label="Chi tiết Tinh vân Orion" class="modal" id="photo-7">
+   <a aria-label="Đóng" class="modal-shade" href="#gallery">
+   </a>
+   <div class="modal-window">
+    <a aria-label="Đóng" class="modal-close" href="#gallery">
+     ×
+    </a>
+    <img alt="Minh họa Tinh vân Orion" src="assets/orion.svg"/>
+    <div class="modal-meta">
+     <div>
+      <span class="overline">
+       CHI TIẾT ẢNH
+      </span>
+      <h2>
+       Tinh vân Orion
+      </h2>
+      <p>
+       CA07 · Tinh vân · SVG
+      </p>
+      <p class="description">
+       Vùng khí và bụi liên sao, nơi các ngôi sao đang hình thành. Hình minh họa tự tạo, không phải ảnh quan sát.
+      </p>
+     </div>
+     <a class="btn btn-primary" download="orion.svg" href="assets/orion.svg">
+      ↓ Tải ảnh
+     </a>
+    </div>
+   </div>
+  </section>
+  <section aria-label="Chi tiết Tinh vân Đại Bàng" class="modal" id="photo-8">
+   <a aria-label="Đóng" class="modal-shade" href="#gallery">
+   </a>
+   <div class="modal-window">
+    <a aria-label="Đóng" class="modal-close" href="#gallery">
+     ×
+    </a>
+    <img alt="Minh họa Tinh vân Đại Bàng" src="assets/eagle.svg"/>
+    <div class="modal-meta">
+     <div>
+      <span class="overline">
+       CHI TIẾT ẢNH
+      </span>
+      <h2>
+       Tinh vân Đại Bàng
+      </h2>
+      <p>
+       CA08 · Tinh vân · SVG
+      </p>
+      <p class="description">
+       Vùng hình thành sao nổi tiếng với những cột khí và bụi. Hình minh họa tự tạo, không phải ảnh quan sát.
+      </p>
+     </div>
+     <a class="btn btn-primary" download="eagle.svg" href="assets/eagle.svg">
+      ↓ Tải ảnh
+     </a>
+    </div>
+   </div>
+  </section>
+  <section aria-label="Chi tiết Tinh vân Vành Khuyên" class="modal" id="photo-9">
+   <a aria-label="Đóng" class="modal-shade" href="#gallery">
+   </a>
+   <div class="modal-window">
+    <a aria-label="Đóng" class="modal-close" href="#gallery">
+     ×
+    </a>
+    <img alt="Minh họa Tinh vân Vành Khuyên" src="assets/ring-nebula.svg"/>
+    <div class="modal-meta">
+     <div>
+      <span class="overline">
+       CHI TIẾT ẢNH
+      </span>
+      <h2>
+       Tinh vân Vành Khuyên
+      </h2>
+      <p>
+       CA09 · Tinh vân · SVG
+      </p>
+      <p class="description">
+       Tinh vân hành tinh có hình dạng vành sáng đặc trưng. Hình minh họa tự tạo, không phải ảnh quan sát.
+      </p>
+     </div>
+     <a class="btn btn-primary" download="ring-nebula.svg" href="assets/ring-nebula.svg">
+      ↓ Tải ảnh
+     </a>
+    </div>
+   </div>
+  </section>
+  <section aria-label="Chi tiết Trạm không gian" class="modal" id="photo-10">
+   <a aria-label="Đóng" class="modal-shade" href="#gallery">
+   </a>
+   <div class="modal-window">
+    <a aria-label="Đóng" class="modal-close" href="#gallery">
+     ×
+    </a>
+    <img alt="Minh họa Trạm không gian" src="assets/space-station.svg"/>
+    <div class="modal-meta">
+     <div>
+      <span class="overline">
+       CHI TIẾT ẢNH
+      </span>
+      <h2>
+       Trạm không gian
+      </h2>
+      <p>
+       CA10 · Thám hiểm · SVG
+      </p>
+      <p class="description">
+       Công trình trên quỹ đạo phục vụ sinh hoạt và nghiên cứu trong không gian. Hình minh họa tự tạo, không phải ảnh quan sát.
+      </p>
+     </div>
+     <a class="btn btn-primary" download="space-station.svg" href="assets/space-station.svg">
+      ↓ Tải ảnh
+     </a>
+    </div>
+   </div>
+  </section>
+  <section aria-label="Chi tiết Robot thám hiểm Sao Hỏa" class="modal" id="photo-11">
+   <a aria-label="Đóng" class="modal-shade" href="#gallery">
+   </a>
+   <div class="modal-window">
+    <a aria-label="Đóng" class="modal-close" href="#gallery">
+     ×
+    </a>
+    <img alt="Minh họa Robot thám hiểm Sao Hỏa" src="assets/mars-rover.svg"/>
+    <div class="modal-meta">
+     <div>
+      <span class="overline">
+       CHI TIẾT ẢNH
+      </span>
+      <h2>
+       Robot thám hiểm Sao Hỏa
+      </h2>
+      <p>
+       CA11 · Thám hiểm · SVG
+      </p>
+      <p class="description">
+       Robot di động dùng để khảo sát bề mặt và vật chất trên Sao Hỏa. Hình minh họa tự tạo, không phải ảnh quan sát.
+      </p>
+     </div>
+     <a class="btn btn-primary" download="mars-rover.svg" href="assets/mars-rover.svg">
+      ↓ Tải ảnh
+     </a>
+    </div>
+   </div>
+  </section>
+  <section aria-label="Chi tiết Kính thiên văn không gian" class="modal" id="photo-12">
+   <a aria-label="Đóng" class="modal-shade" href="#gallery">
+   </a>
+   <div class="modal-window">
+    <a aria-label="Đóng" class="modal-close" href="#gallery">
+     ×
+    </a>
+    <img alt="Minh họa Kính thiên văn không gian" src="assets/space-telescope.svg"/>
+    <div class="modal-meta">
+     <div>
+      <span class="overline">
+       CHI TIẾT ẢNH
+      </span>
+      <h2>
+       Kính thiên văn không gian
+      </h2>
+      <p>
+       CA12 · Thám hiểm · SVG
+      </p>
+      <p class="description">
+       Thiết bị quan sát thiên văn hoạt động ngoài khí quyển Trái Đất. Hình minh họa tự tạo, không phải ảnh quan sát.
+      </p>
+     </div>
+     <a class="btn btn-primary" download="space-telescope.svg" href="assets/space-telescope.svg">
+      ↓ Tải ảnh
+     </a>
+    </div>
+   </div>
+  </section>
+ </body>
+</html>
