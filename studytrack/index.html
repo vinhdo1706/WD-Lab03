@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="StudyTrack — Quản lý nhiệm vụ học tập mẫu">
+    <title>StudyTrack | Quản lý nhiệm vụ học tập</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#tasks">Đến danh sách nhiệm vụ</a>
+    <header class="header">
+        <div class="header-inner">
+            <a class="brand" href="index.html">
+                <img src="assets/logo.svg" alt="Logo StudyTrack" width="40" height="40">
+                <span>StudyTrack</span>
+            </a>
+            <nav aria-label="Điều hướng chính">
+                <a href="#overview">Tổng quan</a>
+                <a href="#tasks">Nhiệm vụ</a>
+                <a href="#new-task">Nhập mới</a>
+            </nav>
+            <span class="demo-label">Dữ liệu mẫu</span>
+        </div>
+    </header>
+    <main class="container">
+        <section id="overview" class="overview" aria-labelledby="overview-title">
+            <div class="intro">
+                <span class="eyebrow">KHÔNG GIAN HỌC TẬP</span>
+                <h1 id="overview-title">Tổ chức nhiệm vụ,<br>chủ động học tập.</h1>
+                <p>StudyTrack giúp sinh viên theo dõi nhiệm vụ, thời hạn và trạng thái theo từng nhóm trong cùng một không gian.</p>
+                <a class="button primary" href="#tasks">Xem nhiệm vụ ↓</a>
+            </div>
+            <aside class="progress-panel" aria-label="Tóm tắt tiến độ mẫu">
+                <span class="eyebrow">TIẾN ĐỘ MẪU</span>
+                <strong class="progress-number">3/9 <small>hoàn thành</small></strong>
+                <progress value="3" max="9" aria-label="Ba trên chín nhiệm vụ hoàn thành">3/9</progress>
+                <p>Tháng 11/2026 · Dữ liệu minh họa, không cập nhật tự động.</p>
+            </aside>
+        </section>
+        <section class="dashboard" aria-label="Thống kê nhiệm vụ">
+            <article class="stat"><span>Tổng nhiệm vụ</span><strong>09</strong><small>3 nhóm học tập</small></article>
+            <article class="stat"><span>Đang làm</span><strong>03</strong><small>Đang thực hiện</small></article>
+            <article class="stat"><span>Hoàn thành</span><strong>03</strong><small>Đã hoàn tất</small></article>
+            <article class="stat"><span>Chưa làm</span><strong>03</strong><small>Chờ thực hiện</small></article>
+        </section>
+        <section id="tasks" aria-labelledby="tasks-title">
+            <div class="section-heading">
+                <div><span class="eyebrow">DANH SÁCH</span><h2 id="tasks-title">Nhiệm vụ học tập</h2><p>Chọn nhóm để di chuyển đến khu vực tương ứng. Mở từng nhiệm vụ để xem chi tiết.</p></div>
+                <a class="button secondary" href="#new-task">+ Nhập nhiệm vụ</a>
+            </div>
+            <div class="task-layout">
+                <aside class="group-panel">
+                    <h3>Danh mục</h3>
+                    <nav class="group-nav" aria-label="Nhóm nhiệm vụ">
+                        <a href="#practice">Thực hành <span>03</span></a>
+                        <a href="#exercise">Bài tập <span>03</span></a>
+                        <a href="#review">Ôn tập <span>03</span></a>
+                    </nav>
+                    <div class="group-note"><strong>Gợi ý</strong><p>Nhấn vào tên nhiệm vụ để xem học phần, thời hạn và nội dung cần thực hiện.</p></div>
+                </aside>
+                <div class="task-groups">
+                    <section id="practice" class="task-group" aria-labelledby="practice-title">
+                        <div class="group-heading"><h3 id="practice-title">Thực hành</h3><span>03 nhiệm vụ</span></div>
+                        <article class="task-card" id="st01" data-status="doing">
+                            <details>
+                                <summary>
+                                    <span class="task-code">ST01</span>
+                                    <span class="task-name"><strong>Thiết kế giao diện HTML/CSS</strong><small>Thiết kế Web · <time datetime="2026-11-28">28/11/2026</time></small></span>
+                                    <span class="status" data-status="doing">Đang làm</span>
+                                </summary>
+                                <div class="task-detail">
+                                    <dl>
+                                        <div><dt>Mã nhiệm vụ</dt><dd>ST01</dd></div>
+                                        <div><dt>Nhóm</dt><dd>Thực hành</dd></div>
+                                        <div><dt>Học phần</dt><dd>Thiết kế Web</dd></div>
+                                        <div><dt>Hạn mẫu</dt><dd>28/11/2026</dd></div>
+                                        <div><dt>Trạng thái</dt><dd>Đang làm</dd></div>
+                                    </dl>
+                                    <p>Xây dựng các vùng giao diện và kiểm tra bố cục desktop/mobile.</p>
+                                </div>
+                            </details>
+                        </article>
+                        <article class="task-card" id="st02" data-status="done">
+                            <details>
+                                <summary>
+                                    <span class="task-code">ST02</span>
+                                    <span class="task-name"><strong>Xây dựng mô hình mạng</strong><small>Thiết kế mạng · <time datetime="2026-11-27">27/11/2026</time></small></span>
+                                    <span class="status" data-status="done">Hoàn thành</span>
+                                </summary>
+                                <div class="task-detail">
+                                    <dl>
+                                        <div><dt>Mã nhiệm vụ</dt><dd>ST02</dd></div>
+                                        <div><dt>Nhóm</dt><dd>Thực hành</dd></div>
+                                        <div><dt>Học phần</dt><dd>Thiết kế mạng</dd></div>
+                                        <div><dt>Hạn mẫu</dt><dd>27/11/2026</dd></div>
+                                        <div><dt>Trạng thái</dt><dd>Hoàn thành</dd></div>
+                                    </dl>
+                                    <p>Mô tả các thiết bị, kết nối và cấu trúc mô hình mạng mẫu.</p>
+                                </div>
+                            </details>
+                        </article>
+                        <article class="task-card" id="st03" data-status="todo">
+                            <details>
+                                <summary>
+                                    <span class="task-code">ST03</span>
+                                    <span class="task-name"><strong>Thực hiện test case</strong><small>Kiểm thử phần mềm · <time datetime="2026-11-29">29/11/2026</time></small></span>
+                                    <span class="status" data-status="todo">Chưa làm</span>
+                                </summary>
+                                <div class="task-detail">
+                                    <dl>
+                                        <div><dt>Mã nhiệm vụ</dt><dd>ST03</dd></div>
+                                        <div><dt>Nhóm</dt><dd>Thực hành</dd></div>
+                                        <div><dt>Học phần</dt><dd>Kiểm thử phần mềm</dd></div>
+                                        <div><dt>Hạn mẫu</dt><dd>29/11/2026</dd></div>
+                                        <div><dt>Trạng thái</dt><dd>Chưa làm</dd></div>
+                                    </dl>
+                                    <p>Chuẩn bị dữ liệu kiểm thử và đối chiếu kết quả mong đợi.</p>
+                                </div>
+                            </details>
+                        </article>
+                    </section>
+                    <section id="exercise" class="task-group" aria-labelledby="exercise-title">
+                        <div class="group-heading"><h3 id="exercise-title">Bài tập</h3><span>03 nhiệm vụ</span></div>
+                        <article class="task-card" id="st04" data-status="done">
+                            <details>
+                                <summary>
+                                    <span class="task-code">ST04</span>
+                                    <span class="task-name"><strong>Phân tích mô hình OSI</strong><small>Mạng máy tính · <time datetime="2026-11-26">26/11/2026</time></small></span>
+                                    <span class="status" data-status="done">Hoàn thành</span>
+                                </summary>
+                                <div class="task-detail">
+                                    <dl>
+                                        <div><dt>Mã nhiệm vụ</dt><dd>ST04</dd></div>
+                                        <div><dt>Nhóm</dt><dd>Bài tập</dd></div>
+                                        <div><dt>Học phần</dt><dd>Mạng máy tính</dd></div>
+                                        <div><dt>Hạn mẫu</dt><dd>26/11/2026</dd></div>
+                                        <div><dt>Trạng thái</dt><dd>Hoàn thành</dd></div>
+                                    </dl>
+                                    <p>Tóm tắt vai trò các tầng và liên hệ với quá trình truyền dữ liệu.</p>
+                                </div>
+                            </details>
+                        </article>
+                        <article class="task-card" id="st05" data-status="doing">
+                            <details>
+                                <summary>
+                                    <span class="task-code">ST05</span>
+                                    <span class="task-name"><strong>Thực hành quản lý tệp</strong><small>Hệ điều hành Unix · <time datetime="2026-11-27">27/11/2026</time></small></span>
+                                    <span class="status" data-status="doing">Đang làm</span>
+                                </summary>
+                                <div class="task-detail">
+                                    <dl>
+                                        <div><dt>Mã nhiệm vụ</dt><dd>ST05</dd></div>
+                                        <div><dt>Nhóm</dt><dd>Bài tập</dd></div>
+                                        <div><dt>Học phần</dt><dd>Hệ điều hành Unix</dd></div>
+                                        <div><dt>Hạn mẫu</dt><dd>27/11/2026</dd></div>
+                                        <div><dt>Trạng thái</dt><dd>Đang làm</dd></div>
+                                    </dl>
+                                    <p>Ôn thao tác thư mục, tệp và quyền truy cập cơ bản.</p>
+                                </div>
+                            </details>
+                        </article>
+                        <article class="task-card" id="st06" data-status="todo">
+                            <details>
+                                <summary>
+                                    <span class="task-code">ST06</span>
+                                    <span class="task-name"><strong>Phân tích giao diện mobile</strong><small>Tính toán di động · <time datetime="2026-11-30">30/11/2026</time></small></span>
+                                    <span class="status" data-status="todo">Chưa làm</span>
+                                </summary>
+                                <div class="task-detail">
+                                    <dl>
+                                        <div><dt>Mã nhiệm vụ</dt><dd>ST06</dd></div>
+                                        <div><dt>Nhóm</dt><dd>Bài tập</dd></div>
+                                        <div><dt>Học phần</dt><dd>Tính toán di động</dd></div>
+                                        <div><dt>Hạn mẫu</dt><dd>30/11/2026</dd></div>
+                                        <div><dt>Trạng thái</dt><dd>Chưa làm</dd></div>
+                                    </dl>
+                                    <p>Nhận xét bố cục và vùng thao tác trên màn hình nhỏ.</p>
+                                </div>
+                            </details>
+                        </article>
+                    </section>
+                    <section id="review" class="task-group" aria-labelledby="review-title">
+                        <div class="group-heading"><h3 id="review-title">Ôn tập</h3><span>03 nhiệm vụ</span></div>
+                        <article class="task-card" id="st07" data-status="done">
+                            <details>
+                                <summary>
+                                    <span class="task-code">ST07</span>
+                                    <span class="task-name"><strong>Ôn tập CSS Selectors</strong><small>Thiết kế Web · <time datetime="2026-11-26">26/11/2026</time></small></span>
+                                    <span class="status" data-status="done">Hoàn thành</span>
+                                </summary>
+                                <div class="task-detail">
+                                    <dl>
+                                        <div><dt>Mã nhiệm vụ</dt><dd>ST07</dd></div>
+                                        <div><dt>Nhóm</dt><dd>Ôn tập</dd></div>
+                                        <div><dt>Học phần</dt><dd>Thiết kế Web</dd></div>
+                                        <div><dt>Hạn mẫu</dt><dd>26/11/2026</dd></div>
+                                        <div><dt>Trạng thái</dt><dd>Hoàn thành</dd></div>
+                                    </dl>
+                                    <p>Ôn selector, cascade và specificity bằng các ví dụ ngắn.</p>
+                                </div>
+                            </details>
+                        </article>
+                        <article class="task-card" id="st08" data-status="doing">
+                            <details>
+                                <summary>
+                                    <span class="task-code">ST08</span>
+                                    <span class="task-name"><strong>Ôn tập IP Subnetting</strong><small>Thiết kế mạng · <time datetime="2026-11-29">29/11/2026</time></small></span>
+                                    <span class="status" data-status="doing">Đang làm</span>
+                                </summary>
+                                <div class="task-detail">
+                                    <dl>
+                                        <div><dt>Mã nhiệm vụ</dt><dd>ST08</dd></div>
+                                        <div><dt>Nhóm</dt><dd>Ôn tập</dd></div>
+                                        <div><dt>Học phần</dt><dd>Thiết kế mạng</dd></div>
+                                        <div><dt>Hạn mẫu</dt><dd>29/11/2026</dd></div>
+                                        <div><dt>Trạng thái</dt><dd>Đang làm</dd></div>
+                                    </dl>
+                                    <p>Luyện xác định địa chỉ mạng, mặt nạ và phạm vi địa chỉ.</p>
+                                </div>
+                            </details>
+                        </article>
+                        <article class="task-card" id="st09" data-status="todo">
+                            <details>
+                                <summary>
+                                    <span class="task-code">ST09</span>
+                                    <span class="task-name"><strong>Ôn tập kỹ thuật kiểm thử</strong><small>Kiểm thử phần mềm · <time datetime="2026-11-30">30/11/2026</time></small></span>
+                                    <span class="status" data-status="todo">Chưa làm</span>
+                                </summary>
+                                <div class="task-detail">
+                                    <dl>
+                                        <div><dt>Mã nhiệm vụ</dt><dd>ST09</dd></div>
+                                        <div><dt>Nhóm</dt><dd>Ôn tập</dd></div>
+                                        <div><dt>Học phần</dt><dd>Kiểm thử phần mềm</dd></div>
+                                        <div><dt>Hạn mẫu</dt><dd>30/11/2026</dd></div>
+                                        <div><dt>Trạng thái</dt><dd>Chưa làm</dd></div>
+                                    </dl>
+                                    <p>Ôn kỹ thuật thiết kế test case và phân biệt kết quả mong đợi với thực tế.</p>
+                                </div>
+                            </details>
+                        </article>
+                    </section>
+                </div>
+            </div>
+        </section>
+        <section id="new-task" class="form-section" aria-labelledby="form-title">
+            <div class="section-heading"><div><span class="eyebrow">BIỂU MẪU</span><h2 id="form-title">Ghi nhận nhiệm vụ mới</h2><p>Nhập thông tin mẫu. Các trường có dấu * là bắt buộc.</p></div></div>
+            <div class="form-layout">
+                <form action="form-result.html" method="get" class="task-form">
+                    <div class="field-row">
+                        <div class="field"><label for="task-code">Mã nhiệm vụ *</label><input id="task-code" name="code" type="text" maxlength="12" placeholder="ST10" required></div>
+                        <div class="field"><label for="task-name">Tên nhiệm vụ *</label><input id="task-name" name="title" type="text" minlength="3" maxlength="100" placeholder="Tên công việc học tập" required></div>
+                    </div>
+                    <div class="field-row">
+                        <div class="field"><label for="task-group">Nhóm *</label><select id="task-group" name="group" required><option value="" selected disabled>Chọn nhóm</option><option value="practice">Thực hành</option><option value="exercise">Bài tập</option><option value="review">Ôn tập</option></select></div>
+                        <div class="field"><label for="subject">Học phần *</label><input id="subject" name="subject" type="text" maxlength="80" required></div>
+                    </div>
+                    <div class="field"><label for="due-date">Hạn hoàn thành *</label><input id="due-date" name="due" type="date" required></div>
+                    <fieldset class="status-field">
+                        <legend>Trạng thái</legend>
+                        <label for="todo"><input id="todo" type="radio" name="status" value="todo" checked> Chưa làm</label>
+                        <label for="doing"><input id="doing" type="radio" name="status" value="doing"> Đang làm</label>
+                        <label for="done"><input id="done" type="radio" name="status" value="done"> Hoàn thành</label>
+                    </fieldset>
+                    <div class="field"><label for="note">Ghi chú</label><textarea id="note" name="note" rows="4" maxlength="500" placeholder="Nội dung cần thực hiện..."></textarea></div>
+                    <div class="form-actions"><button class="button secondary" type="reset">Làm mới</button><button class="button primary" type="submit">Gửi thông tin →</button></div>
+                </form>
+                <aside class="form-note"><span class="eyebrow">LƯU Ý</span><h3>Biểu mẫu mô phỏng</h3><p>Biểu mẫu sử dụng cơ chế xác thực HTML và chuyển đến trang xác nhận tĩnh.</p><p>Danh sách vẫn gồm 9 nhiệm vụ mẫu sau khi gửi. Ứng dụng không lưu, chỉnh sửa hay xóa dữ liệu thực tế.</p><p>Không nhập thông tin nhạy cảm vì phương thức GET có thể hiển thị dữ liệu trên thanh địa chỉ.</p></aside>
+            </div>
+        </section>
+        <footer class="footer"><span>StudyTrack · Quản lý nhiệm vụ học tập</span><span>HTML5 &amp; CSS · Dữ liệu minh họa tĩnh</span></footer>
+    </main>
+</body>
+</html>
